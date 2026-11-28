@@ -14,7 +14,11 @@
 		 
 		 System.out.println("Pré Adolecente");
 		 
-	 } 
+	 } if (idade >= 18 {
+		 
+		 System.out.println("Adulto");
+	 }
+	 
 	 
 	 
  }
